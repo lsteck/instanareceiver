@@ -133,4 +133,12 @@ import (
 )
 ```
 
-
+Use [.env.vault](https://www.dotenv.org/docs/languages/go.html) for dotenv equivalent for go
+```
+ ~/go/src/instanareceiver   main ±
+➜ go get github.com/dotenv-org/godotenvvault
+go: downloading github.com/dotenv-org/godotenvvault v0.6.0
+go: downloading github.com/joho/godotenv v1.5.1
+go: added github.com/dotenv-org/godotenvvault v0.6.0
+go: added github.com/joho/godotenv v1.5.1
+```
