@@ -3,8 +3,9 @@ package main
 import (
 	"fmt"
 
-	"instanareceiver/internal/instrumentation"
-	"instanareceiver/internal/metrics"
+	"github.com/lsteck/instanareceiver/internal/instrumentation"
+
+	"github.com/lsteck/instanareceiver/internal/metrics"
 )
 
 func main() {

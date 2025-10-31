@@ -91,5 +91,46 @@ go: to add module requirements and sums:
 
 Moved packages under internal and removed the go.mod files from them.
 
+### adding to Github
+
+Created new repo
+
+Created README.md
+
+```
+ ~/go/src/instanareceiver
+➜ git init
+Initialized empty Git repository in /Users/lsteck/go/src/instanareceiver/.git/
+ ~/go/src/instanareceiver   main
+➜ git add .
+ ~/go/src/instanareceiver   main ✚
+➜ git csm "first commit"
+[main (root-commit) 5e5f091] first commit
+ 6 files changed, 128 insertions(+)
+ create mode 100644 Notes.md
+ create mode 100644 README.md
+ create mode 100644 go.mod
+ create mode 100644 instanareceiver.go
+ create mode 100644 internal/instrumentation/instrumentation.go
+ create mode 100644 internal/metrics/metrics.go
+ ~/go/src/instanareceiver   main
+➜ git branch -M main
+ ~/go/src/instanareceiver   main
+➜ git remote add origin git@github.com:lsteck/instanareceiver.git
+ ~/go/src/instanareceiver   main
+➜ git push -u origin main
+
+```
+
+Import full path name 
+```
+import (
+	"fmt"
+
+	"github.com/lsteck/instanareceiver/internal/instrumentation"
+
+	"github.com/lsteck/instanareceiver/internal/metrics"
+)
+```
 
 
